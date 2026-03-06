@@ -1,0 +1,7 @@
+{
+  "name": "Sherzodbek Haydarov Portfolio",
+  "description": "A high-performance portfolio for Sherzodbek Haydarov, Data Analyst and Full Stack Developer, featuring an integrated Gemini-powered AI assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
